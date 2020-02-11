@@ -22,4 +22,6 @@ Others:
 
  * [Non-Autoregressive Neural Machine Translation with Enhanced Decoder Input](https://arxiv.org/abs/1812.09664)
 
+ * [Fast Structured Decoding for Sequence Models](https://arxiv.org/abs/1910.11555)
+
  * [LAVA NAT: A Non-Autoregressive Translation Model with Look-Around Decoding and Vocabulary Attention](https://arxiv.org/abs/2002.03084)
