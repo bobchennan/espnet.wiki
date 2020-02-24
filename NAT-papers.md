@@ -6,6 +6,8 @@ Masked Language Model (MLM)-based:
 
  * [Parallel Machine Translation with Disentangled Context Transformer](https://arxiv.org/abs/2001.05136)
 
+ * [Imputer: Sequence Modelling via Imputation and Dynamic Programming](https://arxiv.org/abs/2002.08926)
+
 Insertion-based:
 
  * [Sequence Modeling with Unconstrained Generation Order](https://arxiv.org/abs/1911.00176)
